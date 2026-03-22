@@ -1,0 +1,21 @@
+B6-b
+1:
+Anna: Mary này, tiếng Nhật có khó không?
+Mary: Tiếng Nhật rất khó.
+Anna: Thế còn tiếng Việt thế nào?
+Mary: Tiếng Việt cũng khó nhưng tiếng Nhật khó hơn tiếng Việt.
+Anna: Thế à? Thế tiếng Anh và tiếng Việt, tiếng nào dễ hơn?
+Mary: Theo mình, tiếng Anh dễ hơn.
+2:
+Bell: Tomy, cậu cao bao nhiêu?
+Tomy: 1m80. Còn cậu?
+Bell: Mình cũng 1m80.
+Tomy: Ô, chúng mình cao bằng nhau. Còn Martin cao 1m70.
+Bell: Ừ. Martin thấp hơn mình và cậu.
+3:
+Bell: Quyển từ điển của cậu có bao nhiêu trang?
+Tomy: 1500 trang: Còn quyển của cậu?
+Bell: 1000 trang.
+Tomy: Quyển của cậu mỏng hơn quyển của tớ.
+Bell: Ừ: Nhưng quyển từ điển của Mary chỉ có 800 trang thôi.
+Tomy: Thế thì quyển của tớ dày nhất, của Mary mỏng nhất.
